@@ -1,0 +1,5 @@
+and - 1
+apple - 3
+banana - 2
+orange - 1
+Most frequent word: apple - 3
